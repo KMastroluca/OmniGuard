@@ -1,0 +1,7 @@
+{
+  "name": "OmniGuard Admin Panel",
+  "description": "A sophisticated multi-device management dashboard with real-time telemetry, resource monitoring, and AI-powered performance insights.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
